@@ -105,10 +105,10 @@ streamlit run app.py
 ![Student_Score_Predictor_Dashboard]
 
 ### 1. Dashboard
-![Dashboard](Dashboard.png)
+![Dashboard](Dashboard student_input.png)
 
 ### 2. Expense Analysis
-![Prediction Analysis](prediction_analysis.png)
+![Prediction Analysis](prediction analysis.png)
 
 
 ## 📌 Future Improvements
