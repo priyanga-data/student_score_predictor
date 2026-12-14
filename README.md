@@ -96,6 +96,10 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## 🚀 Live Application
+
+[Click here to try the Student Score Predictor](https://cftey3fhbhexop9o5exhox.streamlit.app/)
+
 ## 📌 Future Improvements
 
 - Improve model performance through hyperparameter tuning.
