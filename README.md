@@ -100,16 +100,16 @@ streamlit run app.py
 
 [Click here to try the Student Score Predictor](https://cftey3fhbhexop9o5exhox.streamlit.app/)
 
-## 📸 Application Screenshot
 
-![Student_Score_Predictor_Dashboard]
+## 📸 Application Screenshots
 
-### 1. Dashboard
-![Dashboard](Dashboard student_input.png)
+### 1. Student Score Predictor Dashboard
 
-### 2. Expense Analysis
-![Prediction Analysis](prediction analysis.png)
+![Student Score Predictor Dashboard](Dashboard%20student_input.png)
 
+### 2. Prediction Analysis
+
+![Prediction Analysis](prediction%20analysis.png)
 
 ## 📌 Future Improvements
 
